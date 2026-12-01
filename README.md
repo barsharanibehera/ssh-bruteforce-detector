@@ -1,6 +1,6 @@
 # SSH Brute-Force Log Detector
 
-A lightweight Python security automation tool that parses authentication logs, detects repeated failed login attempts, and generates a structured JSON incident report.
+A lightweight Python security automation tool that parses SSH authentication logs, detects repeated failed login attempts, and generates a structured JSON incident report.
 
 ## Features
 - Parses raw SSH authentication logs using regular expressions (`re`).
@@ -13,5 +13,10 @@ A lightweight Python security automation tool that parses authentication logs, d
 python detector.py
 ```
 
-## Output
-Generates `incident_report.json` containing timestamps, flagged source IPs, attempt counts, and recommended actions.
+## Demo & Output
+
+### 1. Terminal Execution
+![Terminal Output](terminal_output.png)
+
+### 2. Generated Incident Report (`incident_report.json`)
+![JSON Report](json_report.png)
