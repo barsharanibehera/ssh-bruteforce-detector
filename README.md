@@ -20,3 +20,8 @@ python detector.py
 
 ### 2. Generated Incident Report (`incident_report.json`)
 ![JSON Report](json_report.png)
+
+## Future Improvements
+- Add real-time log tailing (`tail -f`) for continuous monitoring.
+- Integrate GeoIP lookup and AbuseIPDB API enrichment for flagged IPs.
+- Send automated webhook alerts to Slack or Microsoft Teams on `HIGH` severity incidents.
